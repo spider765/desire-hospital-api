@@ -2,7 +2,7 @@ require "active_support/core_ext/integer/time"
 
 Rails.application.configure do
   # Settings specified here will take precedence over those in config/application.rb.
-# 1. This is the most important line for a blank page on Render
+  # 1. This is the most important line for a blank page on Render
   # It tells Rails to actually serve the CSS/JS files from the public folder
   config.public_file_server.enabled = true
 
@@ -50,12 +50,10 @@ Rails.application.configure do
   # Don't log any deprecations.
   config.active_support.report_deprecations = false
 
-  # Replace the default in-process memory cache store with a durable alternative.
-  config.cache_store = :memory_store
+ # Replace the default in-process memory cache store with a durable alternative.
+ config.cache_store = :memory_store
 
-  # Replace the default in-process and non-durable queuing backend for Active Job.
-  config.active_job.queue_adapter = :async
-  
+config.active_job.queue_adapter = :async
 
   # Ignore bad email addresses and do not raise email delivery errors.
   # Set this to true and configure the email server for immediate delivery to raise delivery errors.
@@ -72,7 +70,7 @@ Rails.application.configure do
   #   port: 587,
   #   authentication: :plain
   # }
-  
+
   # Enable locale fallbacks for I18n (makes lookups for any locale fall back to
   # the I18n.default_locale when a translation cannot be found).
   config.i18n.fallbacks = true
